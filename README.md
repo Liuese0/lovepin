@@ -1,16 +1,31 @@
 # lovepin
 
-A new Flutter project.
+Home screen widget messenger for couples. (WIP)
+커플 전용 홈 화면 위젯 메신저. (개발 중)
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- 초대 코드로 1:1 연결
+- 텍스트 / 사진 + 캡션 전송
+- 문구 템플릿, 위젯 테마
+- Supabase Realtime + FCM으로 위젯 갱신 (Android)
 
-A few resources to get you started if this is your first Flutter project:
+## Stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Flutter · Riverpod · Supabase · FCM · home_widget
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run
+
+```bash
+flutter pub get
+flutter run
+```
+
+`.env`
+
+```
+SUPABASE_URL=
+SUPABASE_ANON_KEY=
+```
+
+DB: `supabase/full_setup.sql`
